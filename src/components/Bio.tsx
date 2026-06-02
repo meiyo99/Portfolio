@@ -25,7 +25,7 @@ export default function Bio() {
           <span className="social-dot" aria-hidden="true">·</span>
           <a href="mailto:mayureshnaiduu@gmail.com" className="social-link" role="listitem">Email</a>
           <span className="social-dot" aria-hidden="true">·</span>
-          <a href="https://drive.google.com/file/d/1Tmryvo_VdUm5WSAfHJI4c4cM26BBunw4/view?usp=sharing" className="social-link" role="listitem" target="_blank" rel="noopener noreferrer">Resume</a>
+          <a href="https://drive.google.com/file/d/1ucYwNSrj_1Uiy_JsSaS055GiZfvv4dBX/view?usp=sharing" className="social-link" role="listitem" target="_blank" rel="noopener noreferrer">Resume</a>
         </div>
       </div>
     </section>
